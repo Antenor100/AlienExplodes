@@ -1,0 +1,9 @@
+#personagem{
+    width: 49px;
+    height: 49px;
+    position: absolute;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: 0.05s all;
+    z-index: 9999;
+}
